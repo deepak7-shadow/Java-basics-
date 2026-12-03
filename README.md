@@ -76,6 +76,11 @@ This repository contains beginner-friendly Java programs created to practice pro
 | 68 | Transaction Management | JDBC Transactions |
 | 69 | Batch Insert Records | JDBC Batch Processing |
 | 70 | Display Database Metadata | DatabaseMetaData |
+| 71 | Date and Time API | LocalDate and LocalTime |
+| 72 | Enum in Java | Enumerations |
+| 73 | Wrapper Classes | Type Conversion |
+| 74 | Comparable Interface | Object Sorting |
+| 75 | Serialization and Deserialization | Object Persistence |
 
 ## 🛠️ Technologies Used
 
@@ -111,7 +116,7 @@ cd Java-basics
 Compile a Java program:
 
 ```bash
-javac j70.java
+javac j75.java
 ```
 
 Run the program:
@@ -124,16 +129,6 @@ java Main
 
 For JDBC programs, include the MySQL Connector/J JAR file in your classpath and configure your MySQL credentials.
 
-Example using PowerShell:
-
-```powershell
-javac -cp ".;mysql-connector-j-<version>.jar" j70.java
-
-java -cp ".;mysql-connector-j-<version>.jar" Main
-```
-
-Replace `<version>` with the version in your downloaded JAR filename.
-
 ## 🎯 Learning Objectives
 
 - Understand Java programming fundamentals.
@@ -143,7 +138,7 @@ Replace `<version>` with the version in your downloaded JAR filename.
 - Practice exception handling and file handling.
 - Learn multithreading and Stream API.
 - Understand database connectivity using JDBC.
-- Perform CRUD operations using Java and MySQL.
+- Learn advanced Java concepts.
 - Build practical Java applications.
 
 ## 📈 Future Learning Goals
@@ -151,7 +146,6 @@ Replace `<version>` with the version in your downloaded JAR filename.
 - Advanced Java
 - Java Networking
 - Socket Programming
-- Servlets and JSP
 - Spring Boot
 - REST API Development
 - Data Structures and Algorithms
