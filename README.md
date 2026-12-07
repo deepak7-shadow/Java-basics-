@@ -81,6 +81,11 @@ This repository contains beginner-friendly Java programs created to practice pro
 | 73 | Wrapper Classes | Type Conversion |
 | 74 | Comparable Interface | Object Sorting |
 | 75 | Serialization and Deserialization | Object Persistence |
+| 76 | BigInteger in Java | Large Integer Operations |
+| 77 | BigDecimal in Java | Precise Decimal Calculations |
+| 78 | Optional Class | Null Handling |
+| 79 | Email Validation Using Regex | Regular Expressions |
+| 80 | Properties File Handling | Configuration Management |
 
 ## 🛠️ Technologies Used
 
@@ -116,7 +121,7 @@ cd Java-basics
 Compile a Java program:
 
 ```bash
-javac j75.java
+javac j80.java
 ```
 
 Run the program:
@@ -139,6 +144,7 @@ For JDBC programs, include the MySQL Connector/J JAR file in your classpath and 
 - Learn multithreading and Stream API.
 - Understand database connectivity using JDBC.
 - Learn advanced Java concepts.
+- Work with large numbers and precise calculations.
 - Build practical Java applications.
 
 ## 📈 Future Learning Goals
