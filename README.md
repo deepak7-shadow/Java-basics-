@@ -91,6 +91,11 @@ This repository contains beginner-friendly Java programs created to practice pro
 | 83 | ExecutorService – Thread Pool | Concurrent Programming |
 | 84 | Callable and Future in Java | Asynchronous Task Results |
 | 85 | AtomicInteger – Thread-Safe Counter | Atomic Operations and Multithreading |
+| 86 | CompletableFuture | Asynchronous Programming |
+| 87 | ConcurrentHashMap | Thread-Safe Collections |
+| 88 | CountDownLatch | Thread Coordination |
+| 89 | ReentrantLock | Explicit Thread Locking |
+| 90 | BlockingQueue | Producer-Consumer Pattern |
 
 ## 🛠️ Technologies Used
 
@@ -125,7 +130,7 @@ cd Java-basics
 Compile a Java program:
 
 ```bash
-javac j85.java
+javac j90.java
 ```
 
 Run the program:
@@ -157,6 +162,7 @@ Replace `<version>` with your downloaded Connector/J version.
 - Learn JDBC and database connectivity.
 - Explore Java 8+ features and advanced Java concepts.
 - Understand multithreading and concurrent programming.
+- Practice asynchronous programming and thread coordination.
 
 ## 📈 Future Learning Goals
 
