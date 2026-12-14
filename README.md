@@ -96,6 +96,11 @@ This repository contains beginner-friendly Java programs created to practice pro
 | 88 | CountDownLatch | Thread Coordination |
 | 89 | ReentrantLock | Explicit Thread Locking |
 | 90 | BlockingQueue | Producer-Consumer Pattern |
+| 91 | Semaphore | Thread Resource Management |
+| 92 | CyclicBarrier | Thread Synchronization |
+| 93 | Thread Communication Using wait() and notify() | Inter-Thread Communication |
+| 94 | ForkJoinPool | Parallel Task Processing |
+| 95 | Parallel Streams | Parallel Data Processing |
 
 ## 🛠️ Technologies Used
 
@@ -130,7 +135,7 @@ cd Java-basics
 Compile a Java program:
 
 ```bash
-javac j90.java
+javac j95.java
 ```
 
 Run the program:
@@ -163,6 +168,7 @@ Replace `<version>` with your downloaded Connector/J version.
 - Explore Java 8+ features and advanced Java concepts.
 - Understand multithreading and concurrent programming.
 - Practice asynchronous programming and thread coordination.
+- Learn parallel processing and concurrency utilities.
 
 ## 📈 Future Learning Goals
 
