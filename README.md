@@ -101,6 +101,11 @@ This repository contains beginner-friendly Java programs created to practice pro
 | 93 | Thread Communication Using wait() and notify() | Inter-Thread Communication |
 | 94 | ForkJoinPool | Parallel Task Processing |
 | 95 | Parallel Streams | Parallel Data Processing |
+| 96 | File Handling Using Java NIO | Modern File Input/Output |
+| 97 | List Files in a Directory | Directory Handling |
+| 98 | Copy a File Using Java NIO | File Operations |
+| 99 | Create a ZIP File in Java | File Compression |
+| 100 | Get File Information Using Java NIO | File Attributes |
 
 ## 🛠️ Technologies Used
 
@@ -135,7 +140,7 @@ cd Java-basics
 Compile a Java program:
 
 ```bash
-javac j95.java
+javac j100.java
 ```
 
 Run the program:
@@ -167,8 +172,8 @@ Replace `<version>` with your downloaded Connector/J version.
 - Learn JDBC and database connectivity.
 - Explore Java 8+ features and advanced Java concepts.
 - Understand multithreading and concurrent programming.
-- Practice asynchronous programming and thread coordination.
-- Learn parallel processing and concurrency utilities.
+- Practice asynchronous programming and parallel processing.
+- Learn modern Java file handling using NIO.
 
 ## 📈 Future Learning Goals
 
