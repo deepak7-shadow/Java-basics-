@@ -1,28 +1,45 @@
-import java.nio.file.*;
+import java.io.*;
+import java.util.zip.*;
 
 class Main {
     public static void main(String[] args) {
 
         try {
-            Path source = Paths.get("original.txt");
+            FileWriter writer = new FileWriter("data.txt");
 
-            Path destination = Paths.get("copy.txt");
+            writer.write("Welcome to Java ZIP File Handling!");
 
-            Files.writeString(source, "This is the original file.");
+            writer.close();
 
-            Files.copy(
-                source,
-                destination,
-                StandardCopyOption.REPLACE_EXISTING
-            );
+            FileInputStream input =
+                new FileInputStream("data.txt");
 
-            System.out.println("File copied successfully!");
+            FileOutputStream output =
+                new FileOutputStream("archive.zip");
 
-            System.out.println(
-                "Copied Content: " + Files.readString(destination)
-            );
+            ZipOutputStream zip =
+                new ZipOutputStream(output);
 
-        } catch (Exception e) {
+            ZipEntry entry = new ZipEntry("data.txt");
+
+            zip.putNextEntry(entry);
+
+            byte[] buffer = new byte[1024];
+
+            int length;
+
+            while ((length = input.read(buffer)) > 0) {
+                zip.write(buffer, 0, length);
+            }
+
+            zip.closeEntry();
+
+            zip.close();
+            input.close();
+
+            System.out.println("ZIP file created successfully!");
+
+        } catch (IOException e) {
             System.out.println("Error: " + e.getMessage());
         }
     }
