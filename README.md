@@ -106,6 +106,11 @@ This repository contains beginner-friendly Java programs created to practice pro
 | 98 | Copy a File Using Java NIO | File Operations |
 | 99 | Create a ZIP File in Java | File Compression |
 | 100 | Get File Information Using Java NIO | File Attributes |
+| 101 | UUID Generation in Java | Unique Identifiers |
+| 102 | Stack Implementation Using Deque | Stack and Collections |
+| 103 | PriorityQueue in Java | Priority-Based Collections |
+| 104 | TreeMap in Java | Sorted Map |
+| 105 | BitSet in Java | Bit Manipulation |
 
 ## 🛠️ Technologies Used
 
@@ -140,7 +145,7 @@ cd Java-basics
 Compile a Java program:
 
 ```bash
-javac j100.java
+javac j105.java
 ```
 
 Run the program:
@@ -174,6 +179,7 @@ Replace `<version>` with your downloaded Connector/J version.
 - Understand multithreading and concurrent programming.
 - Practice asynchronous programming and parallel processing.
 - Learn modern Java file handling using NIO.
+- Explore advanced Java collection classes and data structures.
 
 ## 📈 Future Learning Goals
 
