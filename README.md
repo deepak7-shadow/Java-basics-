@@ -111,6 +111,11 @@ This repository contains beginner-friendly Java programs created to practice pro
 | 103 | PriorityQueue in Java | Priority-Based Collections |
 | 104 | TreeMap in Java | Sorted Map |
 | 105 | BitSet in Java | Bit Manipulation |
+| 106 | Base64 Encoding and Decoding | Data Encoding |
+| 107 | Generate SHA-256 Hash | Cryptographic Hashing |
+| 108 | URL Encoding and Decoding | URL Handling |
+| 109 | Number Formatting Using NumberFormat | Locale and Number Formatting |
+| 110 | StringJoiner in Java | String Manipulation |
 
 ## 🛠️ Technologies Used
 
@@ -123,7 +128,7 @@ This repository contains beginner-friendly Java programs created to practice pro
 
 ## 💻 Requirements
 
-- Java Development Kit (JDK)
+- Java Development Kit (JDK 8 or later)
 - Visual Studio Code (optional)
 - Java Extension Pack for VS Code (optional)
 - MySQL Server and MySQL Connector/J for JDBC programs
@@ -145,7 +150,7 @@ cd Java-basics
 Compile a Java program:
 
 ```bash
-javac j105.java
+javac j110.java
 ```
 
 Run the program:
@@ -180,6 +185,8 @@ Replace `<version>` with your downloaded Connector/J version.
 - Practice asynchronous programming and parallel processing.
 - Learn modern Java file handling using NIO.
 - Explore advanced Java collection classes and data structures.
+- Understand encoding, hashing, and URL handling.
+- Practice international number formatting and string manipulation.
 
 ## 📈 Future Learning Goals
 
